@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حجز موعد</title>
+<style>
+    body { 
+    direction: rtl;  
+    font-family: 'Tahoma', sans-serif; 
+    background-color: #fdf6f8;  
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    flex-direction: column; 
+    text-align: center;
+}
+header {
+    background-color: #ffccd5;
+    padding: 20px;
+    border-bottom: 2px solid #e9a7b1;
+    width: 100%;
+ }
+ header img {
+    width: 60px;
+
+ }
+header h1 {
+    margin: 10px 0 0 0;
+    color: #a64455;
+ }
+.container { 
+    width: 100%; 
+    max-width: 500px;  
+    padding: 20px; 
+     text-align: center;
+    justify-content: center; 
+    align-items: center; 
+      margin-top: 20px;
+} 
+h1 { 
+    text-align: center; 
+    color: #c98ca7;  
+    font-size: 24px; 
+    margin-bottom: 20px; 
+} 
+.salon-form { 
+    background-color: #fceef4;  
+    border: 1px solid #f2d7e5;  
+    border-radius: 8px; 
+    padding: 30px; 
+} 
+.form-group { 
+    margin-bottom: 20px; 
+} 
+.form-group > label { 
+    display: block; 
+    color: #c98ca7;  
+    margin-bottom: 8px; 
+    font-weight: bold; 
+} 
+input[type="text"], 
+input[type="email"], 
+input[type="password"] { 
+    width: 100%; 
+    padding: 8px; 
+    border: 1px solid #f2d7e5;  
+    border-radius: 4px; 
+    box-sizing: border-box; / 
+} 
+.options-group { 
+    display: flex; 
+    gap: 20px;  
+} 
+.options-group label { 
+    color: #c98ca7; 
+    font-weight: normal; 
+    display: flex; 
+    align-items: center; 
+    gap: 5px;  
+} 
+.submit-group { 
+    text-align: left;  
+} 
+input[type="submit"] { 
+    background-color: #e6bdd0;  
+    color: #5e2c41;  
+    border: none; 
+    padding: 8px 25px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    cursor: pointer; 
+} 
+input[type="submit"]:hover { 
+    background-color: #d9a6c0;  
+} 
+  .card {
+    background-color: #ffffff;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    text-align: center;
+ }
+      .links {
+    margin-top: 15px;
+ }
+ .links a {
+ display: block;
+    background-color: #f2c5d8;
+    margin: 10px;
+    padding: 12px;
+    border-radius: 10px;
+ color: #333;
+color: #333;
+    text-decoration: none;
+    font-size: 18px;
+ }
+ .links a:hover {
+    background-color: #f1b5cf;
+ }
+</style>
+</head>
+<body>
+    <header>
+    <img src="logo-removebg-preview.png" alt=" ﺷﻌﺎر ">
+    <h1> ﺻﺎﻟون رونق الجمال </h1>
+ </header>
+<div class="container">
+<h1>حجز موعد في صالون رونق الجمال</h1>
+<form class="salon-form" action="index.html">
+<div class="form-group">
+<label for="fullName"> الاسم الكامل:</label>
+<input type="text" id="fullName" name="fullName">
+</div>
+<div class="form-group">
+<label for="email">البريد الإلكتروني:</label>
+<input type="email" id="email" name="email">
+</div>
+<div class="form-group">
+<label for="password">كلمة المرور:</label>
+<input type="password" id="password" name="password">
+</div>
+<div class="form-group">
+<label>نوع الخدمة:</label>
+<div class="options-group">
+<label>
+قص شعر 
+<input type="radio"name="service" value="haircut">
+</label>
+<label>
+تنظيف بشرة 
+<input type="radio"name="service" value="skincare">
+</label>
+<label>
+مناكير 
+<input type="radio"name="service" value="makeup">
+</label>
+</div>
+</div>
+<div class="form-group">
+<label>أيام الحجز المتاحه:</label>
+<div class="options-group">
+<label>
+الأحد 
+<input type="checkbox" name="day" value="sunday">
+</label>
+<label>
+الاثنين 
+<input type="checkbox" name="day" value="monday">
+</label>
+<label>
+الثلاثاء 
+<input type="checkbox" name="day" value="tuesday">
+</label>
+</div>
+</div>
+<div class="submit-group">
+<input type="submit" value="إرسال">
+</div>
+</form>
+</div>
+<div class="card">
+    <h3> روابط تنقل </h3>
+    <div class="links">
+        <a href="noor_home.html"> الصفحة الرئيسية </a>
+        <a href="noor_pics.html"> معرض اﻟﺼور </a>
+        <a href="noor_team.html"> فريق العمل </a>
+        <a href="joudy_Price_Time.html">  المواعيد و الاسعار </a>
+        <a href="qhandora_booking.html"> حجز موعد </a>
+ </div>
+ </div>
+</body>
+</html>
